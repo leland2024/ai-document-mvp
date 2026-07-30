@@ -1,0 +1,1 @@
+"""Knowledge writing assistant backend."""
